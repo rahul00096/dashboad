@@ -21,13 +21,13 @@ const userTypeData = [
 
 export function UserType() {
   return (
-    <div className="bg-white p-8 rounded-[40px] shadow-sm border border-gray-50 h-[380px] flex flex-col">
+    <div className="bg-white p-6 rounded-[40px] shadow-sm border border-gray-50 h-[380px] flex flex-col">
       <div className="flex justify-between items-center mb-2">
         <p className="text-[14px] font-bold text-gray-400 uppercase tracking-widest">Users Ratio by Gender</p>
         <Dropdown label="Week" />
       </div>
       <div className="flex flex-1 items-center">
-        <div className="w-[60%] h-[220px]">
+        <div className="w-[70%] h-[220px]">
           <ResponsiveContainer width="100%" height="100%">
             <PieChart>
               <Pie
@@ -46,7 +46,7 @@ export function UserType() {
             </PieChart>
           </ResponsiveContainer>
         </div>
-        <div className="w-[40%] space-y-6">
+        <div className="w-[30%] space-y-6">
           {userTypeData.map((item) => (
             <div key={item.name} className="flex items-center gap-4">
               <div className="w-4 h-4 rounded-full border-[3px] bg-white shadow-sm" style={{ borderColor: item.color }}></div>

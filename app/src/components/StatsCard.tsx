@@ -2,14 +2,14 @@
 import { TrendingUp, TrendingDown } from "lucide-react";
 
 export default function StatsCard({ title, value, change, isUp, isMain }: any) {
-  // Common classes for both card types to maintain responsiveness
-  const cardBaseClasses = "relative overflow-hidden p-6 rounded-[28px] flex flex-col justify-between h-[160px] w-full transition-all duration-300 hover:shadow-lg";
+  // Mobile par fixed width (min-w-[260px]) aur 'shrink-0' sabse important hai
+  const cardBaseClasses = "relative overflow-hidden p-6 rounded-[28px] flex flex-col justify-between h-[160px] min-w-[260px] md:min-w-0 md:w-full transition-all duration-300 hover:shadow-lg shrink-0";
 
   if (isMain) {
     return (
       <div className={`${cardBaseClasses} bg-[#2D28D4] text-white shadow-xl shadow-indigo-200`}>
         
-        {/* Figma Exact: Layered Wave at Bottom - responsive SVG viewbox */}
+        {/* Layered Wave at Bottom */}
         <div className="absolute inset-x-0 bottom-0 pointer-events-none z-0">
           <svg
             viewBox="0 0 260 100"
